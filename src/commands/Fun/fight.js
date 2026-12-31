@@ -94,7 +94,7 @@ export default {
     // ───── INICIO DEL DUELO ─────
 
     const startEmbed = new EmbedBuilder()
-      .setColor(#0x7d0c04)
+      .setColor(0x7d0c04)
       .setTitle('¡Un duelo ha comenzado!')
       .setDescription(
         `${challenger} y ${opponent} acuerdan una pelea...\n\n` +
@@ -193,7 +193,7 @@ export default {
 
       try {
         const expiredEmbed = new EmbedBuilder()
-          .setColor(#0x000000)
+          .setColor(0x000000)
           .setTitle('Duelo cancelado :(')
           .setDescription(
             'Ninguno de los contrincantes se atrevió a atacar...'
