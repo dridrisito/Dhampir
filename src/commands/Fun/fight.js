@@ -14,7 +14,6 @@ import { InteractionHelper } from '../../utils/interactionHelper.js';
 
 // ───── CONFIGURACIÓN ─────
 
-const COLOR = 0x831e2e;
 const FIGHT_TIMEOUT = 60000;
 
 // GIFs de inicio.
@@ -95,7 +94,7 @@ export default {
     // ───── INICIO DEL DUELO ─────
 
     const startEmbed = new EmbedBuilder()
-      .setColor(#7d0c04)
+      .setColor(#'7d0c04')
       .setTitle('¡Un duelo ha comenzado!')
       .setDescription(
         `${challenger} y ${opponent} acuerdan una pelea...\n\n` +
@@ -161,7 +160,7 @@ export default {
             : challenger;
 
         const resultEmbed = new EmbedBuilder()
-          .setColor(#f7dcc3)
+          .setColor(#'f7dcc3')
           .setTitle('El duelo ha concluido')
           .setDescription(
             `${winner} ha abatido a ${loser}.`
@@ -194,7 +193,7 @@ export default {
 
       try {
         const expiredEmbed = new EmbedBuilder()
-          .setColor(#000000)
+          .setColor(#'000000')
           .setTitle('Duelo cancelado :(')
           .setDescription(
             'Ninguno de los contrincantes se atrevió a atacar...'
