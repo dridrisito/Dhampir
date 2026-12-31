@@ -160,7 +160,7 @@ export default {
             : challenger;
 
         const resultEmbed = new EmbedBuilder()
-          .setColor(#0xf7dcc3)
+          .setColor(0xf7dcc3)
           .setTitle('El duelo ha concluido')
           .setDescription(
             `${winner} ha abatido a ${loser}.`
